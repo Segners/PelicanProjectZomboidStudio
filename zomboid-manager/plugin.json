@@ -1,0 +1,17 @@
+{
+    "id": "zomboid-manager",
+    "name": "Project Zomboid Studio (Build 42)",
+    "author": "Segners",
+    "version": "1.1.0",
+    "description": "Gestionnaire tout-en-un pour Project Zomboid Build 42 : Steam Workshop, Collections, ZombieBuddy 1-clic, Maps, éditeurs visuels server.ini/SandboxVars.lua, diagnostic logs Lua, contrôle Start/Stop/Restart, RAM JVM, Soft-Wipe et Modpack JSON.",
+    "category": "plugin",
+    "url": "https://pelican.dev",
+    "update_url": null,
+    "namespace": "Segners\\ZomboidManager",
+    "class": "ZomboidManagerPlugin",
+    "panels": [
+        "server"
+    ],
+    "panel_version": null,
+    "api_version": 1
+}
